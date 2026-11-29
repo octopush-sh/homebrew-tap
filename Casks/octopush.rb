@@ -13,8 +13,8 @@
 # render replaces; CI runs the same checks on every pull request.
 
 cask "octopush" do
-  version "0.4.154"
-  sha256 "b253331d6455d94f009b987ea1d98bba496d874ab2bceae8925f384d0acde9cc"
+  version "0.4.157"
+  sha256 "4302e0b51d0baf7764837a0fef5029a21313e0d857ec9f68e8e116a92e4c2da9"
 
   # Stable permalink asset published by scripts/release.mjs. `Octopush.dmg` is a
   # byte-copy of the versioned universal DMG, so this URL is arch-agnostic.
